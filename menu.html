@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Page title in browser tab -->
+  <title>Menu | Ember &amp; Olive</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <!-- EDIT: Restaurant name / brand text -->
+      <!-- EDIT: LOGO IMAGE LINK - Uncomment <img> and set src="" to your logo URL or local file path -->
+      <a href="index.html" class="logo">
+        <!-- <img src="https://example.com/your-logo.png" alt="Ember & Olive Logo" class="logo-img" /> -->
+        Ember <span>&amp;</span> Olive
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Our Menu</h1>
+    <p class="section-subtitle">Prepared to order using seasonal farm harvests and sustainable coastal seafood.</p>
+
+    <!-- EDIT: Menu filter buttons (keep data-filter matching section data-category) -->
+    <div class="filter-bar" role="group" aria-label="Menu Category Filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Mains</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+    </div>
+
+    <!-- EDIT: Starters section - To add a food photo to any item, uncomment its <img> and set src="" -->
+    <section class="menu-section" data-category="starters">
+      <h2>Starters &amp; Small Plates</h2>
+      <div class="menu-list">
+        <div class="menu-item">
+          <!-- <img src="https://example.com/sourdough.jpg" alt="Wood-Fired Sourdough" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Wood-Fired Sourdough &amp; Whipped Ricotta</h3>
+            <p>Warm house loaf, wildflower honey, cracked black pepper, flaky sea salt.</p>
+          </div>
+          <span class="menu-price">$11.00</span>
+        </div>
+        <div class="menu-item">
+          <!-- <img src="https://example.com/beet-salad.jpg" alt="Roasted Beet Salad" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Roasted Beet &amp; Citrus Salad</h3>
+            <p>Heirloom beets, blood orange segments, toasted pistachios, goat cheese.</p>
+          </div>
+          <span class="menu-price">$14.00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT: Mains section - Change food items, descriptions, prices, or optional food image src="" -->
+    <section class="menu-section" data-category="mains">
+      <h2>Hearth Mains</h2>
+      <div class="menu-list">
+        <div class="menu-item">
+          <!-- <img src="https://example.com/tagliatelle.jpg" alt="Truffle Wild Mushroom Tagliatelle" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Truffle Wild Mushroom Tagliatelle</h3>
+            <p>House-made pasta, roasted mushrooms, 24-month Parmigiano, black truffle.</p>
+          </div>
+          <span class="menu-price">$24.00</span>
+        </div>
+        <div class="menu-item">
+          <!-- <img src="https://example.com/lamb-shank.jpg" alt="Braised Lamb Shank" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Braised Lamb Shank</h3>
+            <p>Slow-cooked in red wine and rosemary over creamy polenta and gremolata.</p>
+          </div>
+          <span class="menu-price">$31.00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT: Desserts section - Change food items, descriptions, prices, or optional food image src="" -->
+    <section class="menu-section" data-category="desserts">
+      <h2>Desserts</h2>
+      <div class="menu-list">
+        <div class="menu-item">
+          <!-- <img src="https://example.com/lemon-cake.jpg" alt="Olive Oil & Meyer Lemon Cake" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Olive Oil &amp; Meyer Lemon Cake</h3>
+            <p>Served warm with vanilla bean mascarpone and candied citrus peel.</p>
+          </div>
+          <span class="menu-price">$10.00</span>
+        </div>
+        <div class="menu-item">
+          <!-- <img src="https://example.com/chocolate-tart.jpg" alt="Dark Chocolate Espresso Tart" class="menu-item-thumb" /> -->
+          <div>
+            <h3>Dark Chocolate Espresso Tart</h3>
+            <p>70% single-origin ganache, hazelnut crust, espresso whipped cream.</p>
+          </div>
+          <span class="menu-price">$11.00</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <!-- EDIT: Footer address / restaurant name -->
+      <div><strong>Ember &amp; Olive</strong> — 214 Harbor Street</div>
+      <!-- EDIT: SCHEDULE / OPERATING HOURS (Footer) -->
+      <div>Tue–Sun: 11:30 AM – 10:00 PM</div>
+      <!-- EDIT: Copyright year and business name -->
+      <div>&copy; 2026 Ember &amp; Olive Bistro</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

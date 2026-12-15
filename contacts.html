@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Page title in browser tab -->
+  <title>Contacts &amp; Reservations | Ember &amp; Olive</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/contacts.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <!-- EDIT: Restaurant name / brand text -->
+      <!-- EDIT: LOGO IMAGE LINK - Uncomment <img> and set src="" to your logo URL or local file path -->
+      <a href="index.html" class="logo">
+        <!-- <img src="https://example.com/your-logo.png" alt="Ember & Olive Logo" class="logo-img" /> -->
+        Ember <span>&amp;</span> Olive
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contacts.html" class="active">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Contacts &amp; Reservations</h1>
+    <p class="section-subtitle">Reserve a table online, plan a private dinner, or reach out with dietary questions.</p>
+
+    <div class="contact-grid">
+      <div class="info-panel">
+        <!-- EDIT: Restaurant physical address -->
+        <div class="info-block">
+          <h3>Address</h3>
+          <p>214 Harbor Street, Waterfront District</p>
+        </div>
+        <!-- EDIT: SCHEDULE / WEEKLY OPENING HOURS -->
+        <div class="info-block">
+          <h3>Opening Hours</h3>
+          <p>Tuesday – Friday: 11:30 AM – 10:00 PM<br />Saturday – Sunday: 10:30 AM – 11:00 PM<br />Monday: Closed</p>
+        </div>
+        <!-- EDIT: Phone number and contact email -->
+        <div class="info-block">
+          <h3>Phone &amp; Email</h3>
+          <p>(555) 234-8890<br />hello@emberandolive.example</p>
+        </div>
+      </div>
+
+      <div class="form-panel">
+        <!-- EDIT: Reservation form fields and confirmation behavior (see js/main.js) -->
+        <form id="reservation-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Alex Rivera" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="alex@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="guests">Party Size</label>
+            <select id="guests" name="guests">
+              <option value="2">2 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8+">8+ Guests (Large Party)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="notes">Notes or Dietary Requests</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Allergies, patio seating, celebration..."></textarea>
+          </div>
+          <button type="submit" class="btn">Request Reservation</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <!-- EDIT: Footer address / restaurant name -->
+      <div><strong>Ember &amp; Olive</strong> — 214 Harbor Street</div>
+      <!-- EDIT: SCHEDULE / OPERATING HOURS (Footer) -->
+      <div>Tue–Sun: 11:30 AM – 10:00 PM</div>
+      <!-- EDIT: Copyright year and business name -->
+      <div>&copy; 2026 Ember &amp; Olive Bistro</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

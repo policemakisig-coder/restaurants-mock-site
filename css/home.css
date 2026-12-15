@@ -1,0 +1,94 @@
+/* Home Page Specific Styles */
+.hero {
+  /* EDIT: Hero background image or gradient. To use a photo, replace with:
+     background: linear-gradient(rgba(25, 20, 17, 0.65), rgba(25, 20, 17, 0.65)), url('../images/hero.jpg') center/cover no-repeat; */
+  background: linear-gradient(rgba(25, 20, 17, 0.65), rgba(25, 20, 17, 0.65)),
+              radial-gradient(circle at top right, #5c2b16, #1f1b18);
+  color: #ffffff;
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero-tag {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  color: #f3c6a5;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.hero h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #ebe4dc;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero .btn-outline {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.hero .btn-outline:hover {
+  background-color: #ffffff;
+  color: var(--ink);
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.75rem;
+}
+
+/* EDIT: Food image styling on Home signature cards */
+.dish-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.price-tag {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
